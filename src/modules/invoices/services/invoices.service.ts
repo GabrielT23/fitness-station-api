@@ -131,7 +131,7 @@ export class InvoicesService {
 
     return {
       created: true,
-      message: `Fatura de ${referenceMonth} gerada com sucesso`,
+      message: `Fatura de ${referenceMonth.replace('-', '/')} gerada com sucesso`,
     };
   }
 
